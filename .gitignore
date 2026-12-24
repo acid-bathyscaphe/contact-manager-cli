@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.prof
+*.out
+data/app.log
+data/output.json
+data/output.csv
+.venv/
+venv/
+*.egg-info/
