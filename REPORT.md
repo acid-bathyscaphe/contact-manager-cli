@@ -354,3 +354,5 @@ python main.py -i data/contacts.json --mode process -v
 *   8905403 merge: integrate contact book feature
 
 ```
+
+*Отчёт подготовлен в рамках итогового проекта курса «Программирование на Python».*
