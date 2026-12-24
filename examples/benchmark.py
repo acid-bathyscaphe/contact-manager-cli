@@ -8,7 +8,7 @@ from timeit import timeit
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from contactmanager.analyzers import ContactBook
+from contactmanagercli.analyzers import ContactBook
 
 
 def measure_functions():

@@ -1,12 +1,12 @@
 import json
 
-from contactmanager.analyzers import ContactBook
-from contactmanager.factories import (
+from contactmanagercli.analyzers import ContactBook
+from contactmanagercli.factories import (
     create_category_filter,
     create_name_search,
     create_pipeline,
 )
-from contactmanager.pipeline import Pipeline
+from contactmanagercli.pipeline import Pipeline
 
 
 CONTACTS = [

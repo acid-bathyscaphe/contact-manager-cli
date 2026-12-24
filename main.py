@@ -2,10 +2,10 @@ import argparse, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
-from contactmanager.analyzers import ContactBook
-from contactmanager.factories import create_category_filter, create_name_search, create_email_domain_filter, create_pipeline
-from contactmanager.pipeline import Pipeline
-from contactmanager.logger import setup_logging
+from contactmanagercli.analyzers import ContactBook
+from contactmanagercli.factories import create_category_filter, create_name_search, create_email_domain_filter, create_pipeline
+from contactmanagercli.pipeline import Pipeline
+from contactmanagercli.logger import setup_logging
 
 def build_parser():
     parser = argparse.ArgumentParser(description="Система управления контактами")

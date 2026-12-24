@@ -93,7 +93,7 @@ python main.py --input data/input.json --output data/output.csv --mode stats
 
 ```bash
 python -m pytest -q
-python -m pytest --cov=contactmanager --cov-report=term-missing
+python -m pytest --cov=contactmanagercli --cov-report=term-missing
 ```
 
 ## Профилирование

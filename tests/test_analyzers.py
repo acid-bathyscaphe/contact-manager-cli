@@ -1,6 +1,6 @@
 import json, pytest
-from contactmanager.analyzers import ContactBook
-from contactmanager.pipeline import Pipeline
+from contactmanagercli.analyzers import ContactBook
+from contactmanagercli.pipeline import Pipeline
 CONTACTS = [
  {"name":"Alice","phone":"1","email":"alice@gmail.com","category":"work","added_at":"2026-01-01"},
  {"name":"Bob","phone":"2","email":"bob@example.org","category":"family","added_at":"2026-01-02"},

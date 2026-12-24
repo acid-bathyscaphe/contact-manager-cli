@@ -9,7 +9,7 @@ from pathlib import Path
 from ..decorators.tools import log_calls, count_calls, measure_time
 
 REQUIRED_FIELDS = ("name", "phone", "email", "category", "added_at")
-logger = logging.getLogger("contactmanager")
+logger = logging.getLogger("contactmanagercli")
 
 class ContactBook:
     """Инкапсулированная коллекция контактов с JSON/CSV вводом-выводом."""

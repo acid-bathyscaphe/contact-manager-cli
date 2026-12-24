@@ -2,7 +2,7 @@ import functools
 import logging
 import time
 
-logger = logging.getLogger("contactmanager")
+logger = logging.getLogger("contactmanagercli")
 
 
 def log_calls(func):

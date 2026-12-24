@@ -2,7 +2,7 @@ import logging
 from pathlib import Path
 
 def setup_logging(log_file: Path, verbose: bool = False) -> logging.Logger:
-    logger = logging.getLogger("contactmanager")
+    logger = logging.getLogger("contactmanagercli")
     logger.setLevel(logging.DEBUG); logger.propagate = False
     for handler in list(logger.handlers):
         logger.removeHandler(handler)

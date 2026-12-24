@@ -1,6 +1,6 @@
 import pytest
 
-from contactmanager.factories import (
+from contactmanagercli.factories import (
     create_category_filter,
     create_name_search,
     create_email_domain_filter,
