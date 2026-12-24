@@ -1,0 +1,23 @@
+[
+   {
+    "name": "Иван Петров",
+    "phone": "+7-921-123-45-67",
+    "email": "ivan@example.com",
+    "category": "работа",
+    "added_at": "2026-01-15"
+  },
+  {
+    "name": "Мария Сидорова",
+    "phone": "+7-911-987-65-43",
+    "email": "maria@gmail.com",
+    "category": "учёба",
+    "added_at": "2026-02-20"
+  },
+  {
+    "name": "Алексей Козлов",
+    "phone": "+7-903-555-12-34",
+    "email": "alex@example.com",
+    "category": "работа",
+    "added_at": "2026-03-05"
+  }
+]
