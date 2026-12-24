@@ -177,64 +177,67 @@ contact-manager-cli/
 
 ```
 ======================================================================================================= test session starts =======================================================================================================
-platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\Downloads\contact-manager-cli-updated\.venv\Scripts\python.exe
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe
 cachedir: .pytest_cache
-rootdir: C:\Users\User\Downloads\contact-manager-cli-updated\contact-manager-cli
+rootdir: C:\Users\User\Downloads\contact-manager-cli-updated (1)\contact-manager-cli
 configfile: pyproject.toml
 plugins: cov-7.1.0
-collected 27 items                                                                                                                                                                                                                 
+collected 29 items                                                                                                                                                                                                                 
 
 tests/test_analyzers.py::test_magic_methods PASSED                                                                                                                                                                           [  3%] 
-tests/test_analyzers.py::test_call_filter_returns_new_book PASSED                                                                                                                                                            [  7%] 
-tests/test_analyzers.py::test_contacts_are_defensive_copy PASSED                                                                                                                                                             [ 11%] 
-tests/test_analyzers.py::test_duplicate_detection PASSED                                                                                                                                                                     [ 14%] 
-tests/test_analyzers.py::test_group_by_category PASSED                                                                                                                                                                       [ 18%] 
-tests/test_analyzers.py::test_count_email_domains PASSED                                                                                                                                                                     [ 22%] 
-tests/test_analyzers.py::test_from_json PASSED                                                                                                                                                                               [ 25%]
-tests/test_analyzers.py::test_from_csv_and_export PASSED                                                                                                                                                                     [ 29%] 
-tests/test_analyzers.py::test_invalid_contact PASSED                                                                                                                                                                         [ 33%] 
-tests/test_analyzers.py::test_invalid_json_root PASSED                                                                                                                                                                       [ 37%]
-tests/test_factories.py::test_category_filter PASSED                                                                                                                                                                         [ 40%] 
-tests/test_factories.py::test_name_search PASSED                                                                                                                                                                             [ 44%] 
-tests/test_factories.py::test_domain_filter PASSED                                                                                                                                                                           [ 48%] 
-tests/test_factories.py::test_domain_filter_at_prefix PASSED                                                                                                                                                                 [ 51%] 
-tests/test_factories.py::test_pipeline_composes_left_to_right PASSED                                                                                                                                                         [ 55%] 
-tests/test_factories.py::test_empty_pipeline_returns_new_list PASSED                                                                                                                                                         [ 59%] 
-tests/test_factories.py::test_invalid_factory_argument PASSED                                                                                                                                                                [ 62%] 
-tests/test_pipeline.py::test_create_pipeline_returns_pipeline PASSED                                                                                                                                                         [ 66%] 
-tests/test_pipeline.py::test_pipeline_add_filter PASSED                                                                                                                                                                      [ 70%] 
-tests/test_pipeline.py::test_pipeline_process PASSED                                                                                                                                                                         [ 74%]
-tests/test_pipeline.py::test_pipeline_order PASSED                                                                                                                                                                           [ 77%] 
-tests/test_pipeline.py::test_pipeline_len PASSED                                                                                                                                                                             [ 81%] 
-tests/test_pipeline.py::test_pipeline_iter PASSED                                                                                                                                                                            [ 85%] 
-tests/test_pipeline.py::test_empty_pipeline PASSED                                                                                                                                                                           [ 88%] 
-tests/test_pipeline.py::test_pipeline_does_not_change_original_contacts PASSED                                                                                                                                               [ 92%] 
+tests/test_analyzers.py::test_call_filter_returns_new_book PASSED                                                                                                                                                            [  6%] 
+tests/test_analyzers.py::test_contacts_are_defensive_copy PASSED                                                                                                                                                             [ 10%] 
+tests/test_analyzers.py::test_duplicate_detection PASSED                                                                                                                                                                     [ 13%] 
+tests/test_analyzers.py::test_group_by_category PASSED                                                                                                                                                                       [ 17%] 
+tests/test_analyzers.py::test_count_email_domains PASSED                                                                                                                                                                     [ 20%] 
+tests/test_analyzers.py::test_from_json PASSED                                                                                                                                                                               [ 24%]
+tests/test_analyzers.py::test_from_csv_and_export PASSED                                                                                                                                                                     [ 27%]
+tests/test_analyzers.py::test_invalid_contact PASSED                                                                                                                                                                         [ 31%] 
+tests/test_analyzers.py::test_invalid_json_root PASSED                                                                                                                                                                       [ 34%]
+tests/test_decorators.py::test_measure_time_returns_original_result PASSED                                                                                                                                                   [ 37%] 
+tests/test_decorators.py::test_measure_time_logs_even_when_function_raises PASSED                                                                                                                                            [ 41%] 
+tests/test_factories.py::test_category_filter PASSED                                                                                                                                                                         [ 44%] 
+tests/test_factories.py::test_name_search PASSED                                                                                                                                                                             [ 48%]
+tests/test_factories.py::test_domain_filter PASSED                                                                                                                                                                           [ 51%] 
+tests/test_factories.py::test_domain_filter_at_prefix PASSED                                                                                                                                                                 [ 55%] 
+tests/test_factories.py::test_pipeline_composes_left_to_right PASSED                                                                                                                                                         [ 58%] 
+tests/test_factories.py::test_empty_pipeline_returns_new_list PASSED                                                                                                                                                         [ 62%] 
+tests/test_factories.py::test_invalid_factory_argument PASSED                                                                                                                                                                [ 65%] 
+tests/test_pipeline.py::test_pipeline_add_filter PASSED                                                                                                                                                                      [ 72%] 
+tests/test_pipeline.py::test_pipeline_process PASSED                                                                                                                                                                         [ 75%] 
+tests/test_pipeline.py::test_pipeline_order PASSED                                                                                                                                                                           [ 79%] 
+tests/test_pipeline.py::test_pipeline_len PASSED                                                                                                                                                                             [ 82%] 
+tests/test_pipeline.py::test_pipeline_iter PASSED                                                                                                                                                                            [ 86%] 
+tests/test_pipeline.py::test_empty_pipeline PASSED                                                                                                                                                                           [ 89%] 
+tests/test_pipeline.py::test_pipeline_does_not_change_original_contacts PASSED                                                                                                                                               [ 93%] 
 tests/test_pipeline.py::test_process_contacts PASSED                                                                                                                                                                         [ 96%] 
-tests/test_pipeline.py::test_process_contacts_with_filters PASSED                                                                                                                                                            [100%]
+tests/test_pipeline.py::test_process_contacts_with_filters PASSED                                                                                                                                                            [100%] 
 
-======================================================================================================= 27 passed in 0.17s ======================================================================================================== 
+======================================================================================================= 29 passed in 0.30s ========================================================================================================
 ```
 
 ### 4.3. Отчёт о покрытии кода
 
 ```
-Name                                           Stmts   Miss  Cover
-------------------------------------------------------------------
-src\contactmanager\__init__.py                     4      0   100%
-src\contactmanager\analyzers\__init__.py           2      0   100%
-src\contactmanager\analyzers\analyzer.py          83      6    93%
-src\contactmanager\decorators\__init__.py          2      0   100%
-src\contactmanager\decorators\tools.py            31     11    65%
-src\contactmanager\factories\__init__.py           2      0   100%
-src\contactmanager\factories\transformers.py      25      0   100%
-src\contactmanager\pipeline\__init__.py            2      0   100%
-src\contactmanager\pipeline\processor.py          14      0   100%
-tests\__init__.py                                  0      0   100%
-tests\test_analyzers.py                           27      0   100%
-tests\test_factories.py                           23      0   100%
-tests\test_pipeline.py                            70      0   100%
-------------------------------------------------------------------
-TOTAL                                            285     17    94%
+Name                                              Stmts   Miss  Cover
+---------------------------------------------------------------------
+src\contactmanagercli\__init__.py                     4      0   100%
+src\contactmanagercli\analyzers\__init__.py           2      0   100%
+src\contactmanagercli\analyzers\analyzer.py          86      6    93%
+src\contactmanagercli\decorators\__init__.py          2      0   100%
+src\contactmanagercli\decorators\tools.py            28      0   100%
+src\contactmanagercli\factories\__init__.py           2      0   100%
+src\contactmanagercli\factories\transformers.py      25      0   100%
+src\contactmanagercli\pipeline\__init__.py            2      0   100%
+src\contactmanagercli\pipeline\processor.py          14      0   100%
+tests\__init__.py                                     0      0   100%
+tests\test_analyzers.py                              27      0   100%
+tests\test_decorators.py                             21      1    95%
+tests\test_factories.py                              23      0   100%
+tests\test_pipeline.py                               70      0   100%
+---------------------------------------------------------------------
+TOTAL                                               306      7    98%
+
 
 ```
 
