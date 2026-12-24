@@ -340,6 +340,17 @@ python main.py -i data/contacts.json --mode process -v
 ## Приложение В. История коммитов
 
 ```
-[вставьте вывод:
-git log --graph --oneline --all]
+* 0412bce (HEAD -> main) test: add sample input data
+* cad467d fix: add missing package initialization files
+* 2a2d431 docs: add project license
+*   08ce012 (origin/main) merge: integrate cli tooling feature
+|\
+| * f66dd2a (origin/feature/cli-tooling, feature/cli-tooling) docs: document installation and project usage
+| * 52dbfb6 build: add package and development configuration
+| * 86bb209 test: add decorator tests
+| * 3dd56bd feat(decorators): add logging and timing utilities
+| * 333c0ef feat(cli): add process, analyze and stats modes
+|/
+*   8905403 merge: integrate contact book feature
+
 ```
