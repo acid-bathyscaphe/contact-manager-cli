@@ -26,5 +26,5 @@ def create_email_domain_filter(domain: str) -> Filter:
     return email_domain_filter
 
 def create_pipeline(filters):
-    from contactmanager.pipeline.processor import Pipeline
+    from contactmanagercli.pipeline.processor import Pipeline
     return Pipeline(filters)
